@@ -1,0 +1,5 @@
+# Snyk (https://snyk.io) policy file for docs/requirements.txt.
+version: v1.25.1
+# Sphinx 9.2.0 (needed for docutils >=0.23.1) requires Python >=3.13; Snyk's default can't resolve it.
+language-settings:
+  python: '3.13'
